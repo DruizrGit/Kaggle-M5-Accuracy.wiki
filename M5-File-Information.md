@@ -6,7 +6,7 @@ The three main files and their column names with associated meanings are given b
 
 Contains information about the dates the products are sold.
 <ul>
-    <li>**date**: The date in a “y-m-d” format.</li>
+    <li><b>date</b>: The date in a “y-m-d” format.</li>
     <li>**wm_yr_wk**: The id of the week the date belongs to.</li>
     <li>**weekday**: The type of the day (Saturday, Sunday, …, Friday).</li>
     <li>**wday**: The id of the weekday, starting from Saturday.</li>
